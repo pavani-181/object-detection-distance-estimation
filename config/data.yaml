@@ -1,0 +1,14 @@
+# YOLO dataset configuration
+# Dataset is intentionally not included in this repository.
+# Place navigation_dataset/ in the repository root when reproducing training.
+
+path: ../navigation_dataset
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: cone
+  1: barrier
+  2: stop_sign

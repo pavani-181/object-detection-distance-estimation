@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset directories
+navigation_dataset/
+datasets/
+dataset/
+
+# Raw training runs
+runs/
+wandb/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Large intermediate model checkpoints
+last.pt
+
+# Notebook backups
+backup/

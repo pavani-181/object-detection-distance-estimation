@@ -1,0 +1,33 @@
+# Camera configuration for monocular distance estimation
+# These values are ASSUMED and not obtained through physical calibration.
+
+camera:
+  resolution:
+    width: 640
+    height: 480
+
+  intrinsics:
+    fx: 800.0
+    fy: 800.0
+    cx: 320.0
+    cy: 240.0
+
+  distortion_coefficients: [0, 0, 0, 0, 0]
+
+calibration:
+  status: "assumed_not_physically_calibrated"
+
+object_heights_m:
+  cone: 0.50
+  barrier: 0.60
+  stop_sign: 0.60
+
+distance_estimation:
+  formula: "D = fy * H / h"
+  description: "Distance is estimated using the known assumed object height and its pixel height in the image."
+
+limitations:
+  - "Camera intrinsics are assumed."
+  - "Representative object heights are assumed."
+  - "No physical camera calibration was performed."
+  - "Distance estimation was evaluated through software simulation."

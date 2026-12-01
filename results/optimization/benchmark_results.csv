@@ -1,0 +1,4 @@
+Model,Format,Device,Latency_ms,FPS,Model_Size_MB
+YOLO11n,PyTorch,CPU,141.58,7.06,5.25
+YOLO11n,PyTorch,NVIDIA Tesla T4 GPU,17.46,57.28,5.25
+YOLO11n,ONNX FP16 export,CPU,101.55,9.85,5.14
