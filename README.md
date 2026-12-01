@@ -164,7 +164,6 @@ Benchmark artifacts:
 - Barrier detection showed relatively low recall in the recorded evaluation.
 - Distance estimation relies on assumed object dimensions and camera parameters.
 - Distance estimation was simulation-based and not physically validated.
-- Benchmark measurements used different execution pipelines and are not a strictly controlled comparison.
 - ONNX GPU inference was not benchmarked.
 
 ## Future Scope
@@ -173,8 +172,13 @@ Benchmark artifacts:
 - Explore dataset balancing and additional data.
 - Validate distance estimation using a calibrated physical camera.
 - Investigate deployment-oriented inference optimization.
-- Explore integration with a navigation or robotics platform.
+  
 
 ## Project Artifacts
 
 This repository includes the original experimental notebook, model weights, source code, configuration files, recorded results, plots, benchmark artifacts and technical documentation.
+
+## Contact
+Name: Pavani Siva Priya Budharaju
+Mobile No: 8885474199
+Email Address: pavanibudharaju5@gmail.com
