@@ -179,6 +179,6 @@ Benchmark artifacts:
 This repository includes the original experimental notebook, model weights, source code, configuration files, recorded results, plots, benchmark artifacts and technical documentation.
 
 ## Contact
-Name: Pavani Siva Priya Budharaju
-Mobile No: 8885474199
-Email Address: pavanibudharaju5@gmail.com
+-Name: Pavani Siva Priya Budharaju
+-Mobile No: 8885474199
+-Email Address: pavanibudharaju5@gmail.com
